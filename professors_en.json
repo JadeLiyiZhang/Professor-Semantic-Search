@@ -1,0 +1,40 @@
+{
+    "professors": [
+      {"id":"e1","name":"Alan Turner","field":"Computer Science","gender":"male","research_areas":["Artificial Intelligence","Deep Learning","Computer Vision"]},
+      {"id":"e2","name":"Emily Davis","field":"Computer Science","gender":"female","research_areas":["Natural Language Processing","Large Language Models","Prompt Engineering"]},
+      {"id":"e3","name":"John Smith","field":"Electrical Engineering","gender":"male","research_areas":["Robotics","Control Systems","Embedded AI"]},
+      {"id":"e4","name":"Sophia Lee","field":"Human-Computer Interaction","gender":"female","research_areas":["HCI","Usability","User Experience"]},
+      {"id":"e5","name":"Victor Chen","field":"Data Science","gender":"male","research_areas":["Machine Learning","Recommender Systems","Graph Machine Learning"]},
+  
+      {"id":"e6","name":"Olivia Brown","field":"Artificial Intelligence","gender":"female","research_areas":["AI Safety","Causal Inference","Reinforcement Learning"]},
+      {"id":"e7","name":"Harrison Clark","field":"Software Engineering","gender":"male","research_areas":["Distributed Systems","Microservices","Cloud Computing"]},
+      {"id":"e8","name":"Irene Walker","field":"Information Security","gender":"female","research_areas":["Cybersecurity","Cryptography","Secure Systems"]},
+      {"id":"e9","name":"Michael Green","field":"Mathematics","gender":"male","research_areas":["Optimization","Convex Analysis","Numerical Methods"]},
+      {"id":"e10","name":"Julia Park","field":"Computer Vision","gender":"female","research_areas":["Object Detection","3D Vision","Multimodal Perception"]},
+  
+      {"id":"e11","name":"Alex Kim","field":"Artificial Intelligence","gender":"male","research_areas":["Reinforcement Learning","Robotics","Imitation Learning"]},
+      {"id":"e12","name":"Maria Garcia","field":"Bioinformatics","gender":"female","research_areas":["Genomics","Protein Folding","Computational Biology"]},
+      {"id":"e13","name":"Kevin Wright","field":"Statistics","gender":"male","research_areas":["Bayesian Inference","Causal Discovery","Time Series"]},
+      {"id":"e14","name":"Nina Patel","field":"Economics","gender":"female","research_areas":["Econometrics","Market Design","Game Theory"]},
+      {"id":"e15","name":"Leo Zhang","field":"Computer Graphics","gender":"male","research_areas":["Rendering","Neural Rendering","AR/VR"]},
+  
+      {"id":"e16","name":"Chloe Adams","field":"Data Science","gender":"female","research_areas":["A/B Testing","Experiment Design","Lift Measurement"]},
+      {"id":"e17","name":"Rui Huang","field":"Databases","gender":"male","research_areas":["Query Optimization","Vector Databases","Streaming Systems"]},
+      {"id":"e18","name":"Jessica Long","field":"Machine Learning","gender":"female","research_areas":["AutoML","Feature Engineering","Model Interpretability"]},
+      {"id":"e19","name":"Nolan Zhou","field":"Quantum Computing","gender":"male","research_areas":["Quantum Algorithms","Quantum Machine Learning","Error Correction"]},
+      {"id":"e20","name":"Anita Roy","field":"Operations Research","gender":"female","research_areas":["Supply Chain","Stochastic Optimization","Simulation"]},
+  
+      {"id":"e21","name":"Peter Wang","field":"Systems","gender":"male","research_areas":["Operating Systems","Networking","Performance Engineering"]},
+      {"id":"e22","name":"Jing Liu","field":"Computer Science","gender":"female","research_areas":["Information Retrieval","Question Answering","Semantic Search"]},
+      {"id":"e23","name":"Diego Martinez","field":"AI Ethics","gender":"male","research_areas":["Fairness","Accountability","Transparency"]},
+      {"id":"e24","name":"Hannah Nguyen","field":"Natural Language Processing","gender":"female","research_areas":["Summarization","Dialogue Systems","Evaluation"]},
+      {"id":"e25","name":"Eric Thompson","field":"Computer Security","gender":"male","research_areas":["Binary Analysis","Malware Detection","Program Analysis"]},
+  
+      {"id":"e26","name":"Aisha Khan","field":"Data Engineering","gender":"female","research_areas":["Data Pipelines","ETL","Streaming Analytics"]},
+      {"id":"e27","name":"Tom Anderson","field":"Software Systems","gender":"male","research_areas":["Distributed Storage","Consensus","Fault Tolerance"]},
+      {"id":"e28","name":"Priya Shah","field":"Information Systems","gender":"female","research_areas":["Knowledge Graphs","Enterprise Search","Ontology Engineering"]},
+      {"id":"e29","name":"Mark Taylor","field":"Control and Automation","gender":"male","research_areas":["Autonomous Systems","Motion Planning","SLAM"]},
+      {"id":"e30","name":"Zoe Carter","field":"Health Informatics","gender":"female","research_areas":["Clinical NLP","Medical Imaging","Decision Support"]}
+    ]
+  }
+  
